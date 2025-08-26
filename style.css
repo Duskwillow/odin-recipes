@@ -1,0 +1,45 @@
+/* styles.css */
+*{
+    margin:0;
+}
+.head h1{
+    text-align: center;
+    color:chocolate;
+    background-color: rgb(217, 179, 233);
+    height: 80px;
+    align-content: center;
+   
+
+}
+h1  { text-align: center;
+}
+h2, p{
+    padding: 20px;
+}
+img{
+    display: block;
+    margin: auto;
+}
+p{
+    background-color: aliceblue ;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(236, 234, 238);
+}
+.sidebar{
+    background-color: rgb(232, 218, 238);
+   height: 87dvh;
+    width: 120px;
+
+}
+li{ padding: 30px;
+    
+}
+  div ul, div ol{
+    background-color: rgb(219, 226, 232) ;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(236, 234, 238);
+
+  }
+    
